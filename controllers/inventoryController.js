@@ -1,13 +1,17 @@
+const db = require("../db/queries");
+
 function inventory_index(req, res) {
   res.render("index");
 }
 
-function inventory_perk_a_colas(req, res) {
-  res.render("perk-a-colas");
+async function inventory_perk_a_colas(req, res) {
+  const perks = await db.getPerks();
+  res.render("perk-a-colas", { perks: perks });
 }
 
-function inventory_gobblegums(req, res) {
-  res.render("gobblegums");
+async function inventory_gobblegums(req, res) {
+  const gums = await db.getGums();
+  res.render("gobblegums", { gums: gums });
 }
 
 function inventory_all(req, res) {

@@ -10,12 +10,14 @@
             <h3>Color</h3>
             <h3>Quantity</h3>
         </div>
+        <% perks.forEach(perk => { %>
         <div class="product">
-            <p>Juggernog</p>
-            <p>2500</p>
-            <p>Red</p>
-            <p>18</p>
+            <p><%= perk.name %></p>
+            <p><%= perk.cost %></p>
+            <p><%= perk.color %></p>
+            <p><%= perk.quantity %></p>
         </div>
+        <% }) %>
       </ul>
     </main>
   </body>

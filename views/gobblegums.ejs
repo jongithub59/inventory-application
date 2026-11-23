@@ -10,12 +10,14 @@
             <h3>Color</h3>
             <h3>Quantity</h3>
         </div>
+        <% gums.forEach(gum => { %>
         <div class="product">
-            <p>Alchemical Antithesis</p>
-            <p>Normal</p>
-            <p>Purple</p>
-            <p>48</p>
+            <p><%= gum.name %></p>
+            <p><%= gum.rarity %></p>
+            <p><%= gum.color %></p>
+            <p><%= gum.quantity %></p>
         </div>
+        <% }) %>
       </ul>
     </main>
   </body>
