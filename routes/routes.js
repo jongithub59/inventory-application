@@ -13,9 +13,10 @@ router.get("/gobblegums/:id", inventoryController.inventory_details);
 
 router.get("/all", inventoryController.inventory_all);
 
-router.get("/new-product", inventoryController.inventory_new_perk);
+router.get("/new-perk", inventoryController.inventory_new_perk);
 router.get("/new-gum", inventoryController.inventory_new_gum);
 
-router.post("/new-product", inventoryController.inventory_new_post);
+router.post("/new-gum", inventoryController.inventory_gum_post);
+router.post("/new-perk", inventoryController.inventory_perk_post);
 
 module.exports = router;

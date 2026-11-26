@@ -5,11 +5,11 @@
       <header class="content-header"><h2>Add Perk-a-Cola</h2></header>
 
       <div class="create-container container">
-        <form action="/new" method="POST">
+        <form action="/new-perk" method="POST">
           <label for="name">Name:</label>
           <input type="text" id="name" name="nameField" required />
           <label for="cost">Cost:</label>
-          <input type="text" id="cost" name="costField" required />
+          <input type="number" id="cost" name="costField" step="500" required />
           <label for="color">Color:</label>
           <input type="text" id="color" name="colorField" required />
           <label for="quantity">Quantity:</label>
