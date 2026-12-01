@@ -16,6 +16,9 @@
             <p><%= perk.cost %></p>
             <p><%= perk.color %></p>
             <p><%= perk.quantity %></p>
+            <a href="/item/1/<%= perk.id %>">
+              <button class="details-button">Details</button>
+            </a>
         </div>
         <% }) %>
       </ul>

@@ -52,6 +52,13 @@ header a:visited,
   flex-direction: column;
 }
 
+.details-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
 .container {
   padding-top: 2em;
   display: flex;
@@ -83,9 +90,18 @@ h2 {
   width: 80%;
 }
 
+.product > a {
+  grid-column: 1 / -1;
+  margin: 0;
+}
+
+.details-button {
+  width: 100%;
+  cursor: pointer;
+}
+
 .product {
-  border-bottom: 1px solid grey;
-  padding: 20px 0;
+  padding-top: 16px;
 }
 
 .product p,
